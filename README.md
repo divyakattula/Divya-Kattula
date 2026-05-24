@@ -8,4 +8,4 @@
 
 > 📊 Specializing in **Power BI · SQL · Python · Tableau · Excel**  
 > 🏢 Open to Data Analyst & BI roles  
-> 📍 [Toronto, Canada]
+> 📍 [Barrie, Canada]
